@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "986999783928",
+    "project_id": "prxy-492011",
+    "storage_bucket": "prxy-492011.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986999783928:android:15d7e8d9b10fbe77e0d60d",
+        "android_client_info": {
+          "package_name": "com.prxygolfleague.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "986999783928-ah3v53f4ilet454049l4erlcdluuj21b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFFXk_MAF53U40lDjWnv2kqVpxALJtFPM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "986999783928-ah3v53f4ilet454049l4erlcdluuj21b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
